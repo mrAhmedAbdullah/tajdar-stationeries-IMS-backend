@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot: Tajdar IMS",
+      "request": "launch",
+      "mainClass": "in.tajdar.ims.ImsApplication",
+      "projectName": "backend",
+      "cwd": "${workspaceFolder}/backend",
+      "env": {
+        "DB_HOST": "localhost",
+        "DB_NAME": "tajdar_ims",
+        "DB_USER": "root",
+        "DB_PASSWORD": "your_mysql_password",
+        "JWT_SECRET": "TajdarStationerisSuperSecretKeyForJwtSigning2026"
+      }
+    }
+  ]
+}
