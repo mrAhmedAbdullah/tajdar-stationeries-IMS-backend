@@ -43,7 +43,7 @@ public class SecurityConfig {
                     .requestMatchers("/api/auth/**").permitAll()
                     .requestMatchers(HttpMethod.DELETE, "/api/products/**").hasRole("ADMIN")
                     .requestMatchers("/api/products/**").authenticated()
-                        .anyRequest().authenticated()
+                    .requestMatchers("/**").permitAll()
                 )
                 .exceptionHandling(ex -> ex
                     .authenticationEntryPoint((req, res, e)->{
